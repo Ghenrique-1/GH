@@ -115,8 +115,10 @@ nav a:hover::after {
 }
 
 .hero {
-    margin-top: 100px;
-    padding: 100px 0;
+    margin: 100px auto 0;
+    max-width: 1200px;
+    width: 100%;
+    padding: 100px 20px;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 80px;
@@ -689,7 +691,7 @@ footer {
     .hero {
         grid-template-columns: 1fr;
         gap: 40px;
-        padding: 60px 0;
+        padding: 60px 20px;
     }
 
     .hero-content h1 {
@@ -745,5 +747,19 @@ footer {
 
     .project-image--doc {
         height: 300px;
+    }
+}
+
+/* Acessibilidade: respeita quem prefere menos animações */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.001ms !important;
+        animation-delay: 0s !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        transition-delay: 0s !important;
+        scroll-behavior: auto !important;
     }
 }
