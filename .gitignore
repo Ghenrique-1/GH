@@ -1,0 +1,10 @@
+# Visual Studio / VS Code
+.vs/
+*.user
+*.suo
+*.slnx.docstates
+
+# Sistema
+Thumbs.db
+.DS_Store
+desktop.ini
